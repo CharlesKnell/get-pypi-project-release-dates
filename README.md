@@ -1,8 +1,9 @@
 pypi_release_dates.py
 Copyright (c) 2026 Charles Knell
 
-This is a CLI tool for lising the release versions of one or more PyPI projects and 
+This is a CLI tool for listing the release versions of one or more PyPI projects and 
 the date and time each release was first uploaded, using PyPI's JSON Simple API (PEP 691 / PEP 700).
+For a full features list, see pypi_release_dates.py
 
 Usage:
 python pypi_release_dates.py PROJECT [PROJECT ...] [--limit N]
